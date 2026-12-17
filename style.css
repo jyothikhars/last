@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #111827;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: #c084fc;
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #c084fc;
+}
+
+/* Home */
+
+.home {
+    min-height: 90vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 8%;
+    gap: 30px;
+}
+
+.home-content h3 {
+    color: #c084fc;
+    font-size: 25px;
+}
+
+.home-content h1 {
+    font-size: 50px;
+    margin: 15px 0;
+}
+
+.home-content h2 {
+    color: #c084fc;
+}
+
+.home-content p {
+    max-width: 450px;
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #a855f7;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+/* Profile Image */
+
+.profile img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #c084fc;
+}
+
+/* Common Sections */
+
+section:not(.home) {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h1 {
+    color: #c084fc;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* About */
+
+.about p {
+    line-height: 1.8;
+}
+
+.details {
+    margin-top: 25px;
+    line-height: 2;
+}
+
+/* Education */
+
+.card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 550px;
+    margin: auto;
+    line-height: 2;
+    border: 1px solid #a855f7;
+}
+
+/* Skills and Languages */
+
+.skill-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-list span {
+    background: #1e293b;
+    padding: 15px 25px;
+    border-radius: 10px;
+    border: 1px solid #a855f7;
+}
+
+.skill-list span:hover {
+    background: #9333ea;
+}
+
+/* Contact */
+
+.contact p {
+    margin: 20px;
+    font-size: 18px;
+}
+
+.contact a {
+    color: #c084fc;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111827;
+    color: #c084fc;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home-content h1 {
+        font-size: 35px;
+    }
+
+    .profile img {
+        width: 200px;
+        height: 200px;
+    }
+}
